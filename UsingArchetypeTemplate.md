@@ -4,7 +4,7 @@ This page describes how to use the docbkx-quickstart-archetype
 
 A maven archetype is a template system to initialize a new maven project. It allows you to quick start as a default layout and additional files (with meaning for the current project) are created.
 
-* docbkx-quickstart-archetype* creates a default project with:
+`docbkx-quickstart-archetype` creates a default project with:
 * a pom.xml file already configured
 * a sample docbook document
 * a docbook stylesheet customization for fop
@@ -12,7 +12,7 @@ A maven archetype is a template system to initialize a new maven project. It all
 
 # How to use 
 ## Fresh install 
-If you don't have nay docbkx-tools plugins already installed in your locale maven repository (2.0.10-SNAPSHOT +) you will have to use the following command line to initialize a project:
+If you don't have any docbkx-tools plugins already installed in your locale maven repository (2.0.10-SNAPSHOT +) you will have to use the following command line to initialize a project:
 
 ```shell
 mvn archetype:create 
