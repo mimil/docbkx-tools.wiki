@@ -39,7 +39,7 @@ Choose archetype:
 Choose a number:  (1/2/3/4/5 ...
 ```
 
-And choose the number corresponding to _docbkx-quickstart-archetype_
+And choose the number corresponding to `docbkx-quickstart-archetype`
 
 If you are not prompted for a local repository you can try this command:
 
@@ -52,7 +52,7 @@ If everything runs fine you should have your project.
 
 Now enter you project and run `mvn pre-site` to start the preconfigured execution and you should notice a `target/docbkx/pdf/book.pdf` file.
 
-As for now only 2.0.10-SNAPSHOT supports the archetype feature, so you will also need to add our snapshot repository to either the generated pom.xml or within you $home/settings.xml - Have a look at HowToUseRepositories for more information about this
+As for now only 2.0.10-SNAPSHOT supports the archetype feature, so you will also need to add our snapshot repository to either the generated `pom.xml` or within you `$home/settings.xml` - Have a look [[HowToUseRepositories]] for more information about this
 
 # Still lost?
 
